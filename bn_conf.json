@@ -1,4 +1,5 @@
 {
-  "cfg_usd": 4200,
-  "cfg_leverage": 7
+  "cfg_usd": 3,
+  "cfg_leverage": 2,
+  "cfg_threshold_usd": 30000
 }
